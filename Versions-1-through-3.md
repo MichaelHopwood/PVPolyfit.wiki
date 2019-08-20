@@ -1,5 +1,6 @@
 PARAMETERS
-----------
+==========
+
     DataFrames (train_df and test_df)
         a. Index: must be of form '%m/%d/%Y %H:%M:%S %p'
             i. Use pd.to_datetime(...).strptime('%m/%d/%Y %H:%M:%S %p') if change is necessary
